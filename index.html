@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Izhar - Full-Stack MERN Developer</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- External Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="/" class="navbar-logo">
+                <i class="fas fa-code"></i> IZHAR
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#background" class="nav-link">Background</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li>
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>IZHAR</h1>
+            <h2>Aspiring Full-Stack MERN Developer</h2>
+            <p>I'm learning to build web applications using the MERN stack. Passionate about solving problems through code, collaborating with others, and continuously improving my development skills.</p>
+            <div>
+                <a href="#projects" class="cta-button">View My Work</a>
+                <a href="#contact" class="cta-button-secondary">Get in Touch</a>
+            </div>
+            <div class="social-icons">
+                <a href="https://github.com/malakizhar" class="social-icon" target="_blank" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://linkedin.com/in/malak-izhar" class="social-icon" target="_blank" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="https://twitter.com/malakizhar" class="social-icon" target="_blank" aria-label="Twitter">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="mailto:malakizhar81@gmail.com" class="social-icon" aria-label="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Background Section -->
+    <section id="background">
+        <h2 class="section-title">Background</h2>
+        <p class="section-subtitle">Education, certifications, and professional development</p>
+        <div class="timeline-container">
+            <div class="timeline-item fade-in">
+                <div class="timeline-marker">📚</div>
+                <div class="timeline-content">
+                    <h3>Full-Stack Web Development Bootcamp</h3>
+                    <div class="meta">2025 - Present</div>
+                    <p>Currently enrolled in a 12-week intensive bootcamp learning the MERN stack. Hands-on projects covering HTML, CSS, JavaScript, React, Node.js, Express.js, and MongoDB.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item fade-in">
+                <div class="timeline-marker">🎓</div>
+                <div class="timeline-content">
+                    <h3>Bachelor of Science in Computer Science</h3>
+                    <div class="meta">2022 - 2026</div>
+                    <p>Currently pursuing degree focusing on software development fundamentals. Completed courses in Data Structures, Algorithms, and Web Development basics.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item fade-in">
+                <div class="timeline-marker">🏆</div>
+                <div class="timeline-content">
+                    <h3>JavaScript Essentials Certificate</h3>
+                    <div class="meta">2024</div>
+                    <p>Completed JavaScript certification covering ES6+, async programming, DOM manipulation, and fundamental programming concepts for web development.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item fade-in">
+                <div class="timeline-marker">🚀</div>
+                <div class="timeline-content">
+                    <h3>React Basics Course Completed</h3>
+                    <div class="meta">2025</div>
+                    <p>Successfully completed React fundamentals course covering components, hooks, state management, and building interactive user interfaces.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-subtitle">My first projects - learning by building</p>
+        <div class="projects-grid">
+            <!-- Project 1 -->
+            <div class="project-card fade-in">
+                <div class="project-body">
+                    <h3>Simple Todo App</h3>
+                    <p class="project-role">Solo Developer</p>
+                    <p>Built my first React application with add, delete, and mark complete functionality. Uses localStorage to persist tasks. Responsive design with Tailwind CSS styling.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">React.js</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">Tailwind CSS</span>
+                        <span class="tech-tag">localStorage</span>
+                    </div>
+            
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card fade-in">
+                <div class="project-body">
+                    <h3>Weather Forecast App</h3>
+                    <p class="project-role">Solo Developer</p>
+                    <p>Created a weather application using OpenWeather API. Users can search for cities and view current weather, temperature, and forecasts with a clean, intuitive interface.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">React.js</span>
+                        <span class="tech-tag">OpenWeather API</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">Fetch API</span>
+                    </div>
+                 
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card fade-in">
+                <div class="project-body">
+                    <h3>Blog Site with Node Backend</h3>
+                    <p class="project-role">Full-Stack Developer</p>
+                    <p>Built a simple blogging platform with Node.js & Express backend. Users can create, read, and delete blog posts. Data stored in MongoDB with basic authentication.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">React.js</span>
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">Express.js</span>
+                        <span class="tech-tag">MongoDB</span>
+                    </div>
+                   
+                </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="project-card fade-in">
+                <div class="project-body">
+                    <h3>Portfolio Website</h3>
+                    <p class="project-role">Solo Developer</p>
+                    <p>Designed and built a personal portfolio website to showcase projects and skills. Features dark/light theme toggle, smooth scrolling, and responsive mobile design.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">Responsive Design</span>
+                    </div>
+         
+                </div>
+            </div>
+
+            <!-- Project 5 -->
+            <div class="project-card fade-in">
+                <div class="project-body">
+                    <h3>Calculator App</h3>
+                    <p class="project-role">Solo Developer</p>
+                    <p>Built a functional calculator with React supporting basic arithmetic operations. Features clear button, decimal support, and keyboard functionality.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">React.js</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">Event Handling</span>
+                    </div>
+                    
+                </div>
+            </div>
+
+            <!-- Project 6 -->
+            <div class="project-card fade-in">
+                <div class="project-body">
+                    <h3>Movie Search App</h3>
+                    <p class="project-role">Solo Developer</p>
+                    <p>Created an app to search movies using OMDB API. Users can view movie details, ratings, and reviews. Implemented pagination and loading states.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">React.js</span>
+                        <span class="tech-tag">OMDB API</span>
+                        <span class="tech-tag">Axios</span>
+                        <span class="tech-tag">CSS Grid</span>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2 class="section-title">Technical Skills</h2>
+        <p class="section-subtitle">Technologies and tools I'm learning</p>
+        <div class="skills-grid">
+            <!-- Frontend Skills -->
+            <div class="skill-category fade-in">
+                <h3><i class="fas fa-laptop"></i> Frontend</h3>
+                <div class="skill-item fade-in" style="--delay: 0;">
+                    <div class="skill-name">
+                        <span>HTML5</span>
+                        <span>80%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--width: 80%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item fade-in" style="--delay: 1;">
+                    <div class="skill-name">
+                        <span>CSS3 & Responsive Design</span>
+                        <span>75%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--width: 75%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item fade-in" style="--delay: 2;">
+                    <div class="skill-name">
+                        <span>JavaScript (ES6+)</span>
+                        <span>70%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--width: 70%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item fade-in" style="--delay: 3;">
+                    <div class="skill-name">
+                        <span>React.js Fundamentals</span>
+                        <span>65%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--width: 65%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item fade-in" style="--delay: 4;">
+                    <div class="skill-name">
+                        <span>Tailwind CSS</span>
+                        <span>70%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--width: 70%;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Backend Skills -->
+            <div class="skill-category fade-in">
+                <h3><i class="fas fa-server"></i> Backend</h3>
+                <div class="skill-item fade-in" style="--delay: 0;">
+                    <div class="skill-name">
+                        <span>Node.js Basics</span>
+                        <span>60%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--width: 60%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item fade-in" style="--delay: 1;">
+                    <div class="skill-name">
+                        <span>Express.js Fundamentals</span>
+                        <span>65%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--width: 65%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item fade-in" style="--delay: 2;">
+                    <div class="skill-name">
+                        <span>REST API Development</span>
+                        <span>62%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--width: 62%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item fade-in" style="--delay: 3;">
+                    <div class="skill-name">
+                        <span>Routing & Middleware</span>
+                        <span>60%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--width: 60%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item fade-in" style="--delay: 4;">
+                    <div class="skill-name">
+                        <span>Basic Authentication</span>
+                        <span>55%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--width: 55%;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Database & Tools -->
+            <div class="skill-category fade-in">
+                <h3><i class="fas fa-database"></i> Database & Tools</h3>
+                <div class="skill-item fade-in" style="--delay: 0;">
+                    <div class="skill-name">
+                        <span>MongoDB Basics</span>
+                        <span>65%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--width: 65%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item fade-in" style="--delay: 1;">
+                    <div class="skill-name">
+                        <span>Git & GitHub</span>
+                        <span>70%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--width: 70%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item fade-in" style="--delay: 2;">
+                    <div class="skill-name">
+                        <span>Postman API Testing</span>
+                        <span>65%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--width: 65%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item fade-in" style="--delay: 3;">
+                    <div class="skill-name">
+                        <span>VS Code & Dev Tools</span>
+                        <span>75%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--width: 75%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item fade-in" style="--delay: 4;">
+                    <div class="skill-name">
+                        <span>npm & Package Management</span>
+                        <span>65%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--width: 65%;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Soft Skills -->
+            <div class="skill-category fade-in">
+                <h3><i class="fas fa-lightbulb"></i> Soft Skills</h3>
+                <div class="skill-item fade-in" style="--delay: 0;">
+                    <div class="skill-name">
+                        <span>Problem Solving</span>
+                        <span>75%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--width: 75%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item fade-in" style="--delay: 1;">
+                    <div class="skill-name">
+                        <span>Teamwork & Collaboration</span>
+                        <span>72%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--width: 72%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item fade-in" style="--delay: 2;">
+                    <div class="skill-name">
+                        <span>Communication</span>
+                        <span>70%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--width: 70%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item fade-in" style="--delay: 3;">
+                    <div class="skill-name">
+                        <span>Quick Learner</span>
+                        <span>80%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--width: 80%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item fade-in" style="--delay: 4;">
+                    <div class="skill-name">
+                        <span>Time Management</span>
+                        <span>68%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--width: 68%;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience">
+        <h2 class="section-title">Professional Experience</h2>
+        <p class="section-subtitle">Learning journey and career development</p>
+        <div class="experience-timeline">
+            <div class="experience-item fade-in">
+                <div class="experience-content">
+                    <h3>Bootcamp Student & Aspiring Developer</h3>
+                    <div class="experience-company">Full-Stack Web Development Bootcamp</div>
+                    <div class="experience-dates">January 2025 - Present</div>
+                    <p>Currently enrolled in intensive 12-week bootcamp, learning MERN stack fundamentals and web development best practices.</p>
+                    <ul>
+                        <li>Building projects with React.js, Node.js, Express.js, and MongoDB</li>
+                        <li>Learning version control with Git and GitHub</li>
+                        <li>Practicing responsive design and mobile-first development</li>
+                        <li>Collaborating with peers on group projects and pair programming</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="experience-item fade-in">
+                <div class="experience-content">
+                    <h3>Freelance Junior Web Developer</h3>
+                    <div class="experience-company">Self-Employed</div>
+                    <div class="experience-dates">June 2024 - Present</div>
+                    <p>Taking on small projects to build real-world experience and develop professional skills.</p>
+                    <ul>
+                        <li>Created 3+ static websites and landing pages using HTML, CSS, and JavaScript</li>
+                        <li>Built React-based projects for small business clients</li>
+                        <li>Handled client communication and collected requirements</li>
+                        <li>Deployed projects to GitHub Pages and Vercel</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="experience-item fade-in">
+                <div class="experience-content">
+                    <h3>Self-Directed Learning & Skill Development</h3>
+                    <div class="experience-company">Online Learning Platforms</div>
+                    <div class="experience-dates">January 2024 - December 2024</div>
+                    <p>Dedicated year of learning through online courses and hands-on projects to transition into web development.</p>
+                    <ul>
+                        <li>Completed JavaScript fundamentals and ES6+ courses</li>
+                        <li>Built 10+ projects to practice React and frontend development</li>
+                        <li>Started contributing to open-source projects on GitHub</li>
+                        <li>Learned CSS frameworks like Tailwind CSS and Bootstrap</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="experience-item fade-in">
+                <div class="experience-content">
+                    <h3>Technical Support Associate</h3>
+                    <div class="experience-company">Tech Support Company</div>
+                    <div class="experience-dates">March 2023 - December 2023</div>
+                    <p>Entry-level technical support role that sparked interest in web development.</p>
+                    <ul>
+                        <li>Provided customer support for web applications and software</li>
+                        <li>Troubleshot technical issues and documented solutions</li>
+                        <li>Learned how web applications work from a user perspective</li>
+                        <li>Decided to pursue web development as a full-time career</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials">
+        <h2 class="section-title">What People Say</h2>
+        <p class="section-subtitle">Feedback from clients and colleagues</p>
+        <div class="testimonials-container">
+            <div class="testimonial-carousel">
+                <div class="testimonial-card fade-in">
+                    <p class="testimonial-text">"Izhar built a beautiful portfolio website for my small business. Quick turnaround, great communication, and exactly what we needed. Would definitely hire again!"</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">SP</div>
+                        <div>
+                            <div class="testimonial-name">Sarah Peterson</div>
+                            <div class="testimonial-title">Small Business Owner</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card fade-in">
+                    <p class="testimonial-text">"Great to see someone passionate about learning web development! Izhar's portfolio projects show solid growth and understanding of core concepts. Very promising!"</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">JC</div>
+                        <div>
+                            <div class="testimonial-name">John Chen</div>
+                            <div class="testimonial-title">Bootcamp Instructor</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card fade-in">
+                    <p class="testimonial-text">"Working with Izhar on the blog project was a great experience. He's eager to learn, open to feedback, and consistently delivers quality work. Great team member!"</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">AK</div>
+                        <div>
+                            <div class="testimonial-name">Amy Kim</div>
+                            <div class="testimonial-title">Fellow Bootcamp Student</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card fade-in">
+                    <p class="testimonial-text">"Izhar is very organized and detail-oriented with code. He asks great questions and pays attention to user experience. Looking forward to seeing him grow as a developer!"</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">MC</div>
+                        <div>
+                            <div class="testimonial-name">Marcus Chen</div>
+                            <div class="testimonial-title">Code Reviewer, GitHub OSS</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements">
+        <h2 class="section-title">Achievements</h2>
+        <p class="section-subtitle">Certifications, awards, and milestones</p>
+        <div class="achievements-grid">
+            <div class="achievement-card fade-in premium-card">
+                <div class="achievement-badge">★</div>
+                <div class="achievement-icon">
+                    <i class="fas fa-certificate"></i>
+                </div>
+                <h3>JavaScript Fundamentals</h3>
+                <p class="achievement-issuer">Issued by: Codecademy</p>
+                <p class="achievement-date">Completed: January 2025</p>
+                <p class="achievement-desc">Mastered ES6+ syntax, asynchronous programming, and DOM manipulation</p>
+                <div class="achievement-badge-bar">
+                    <span class="badge-pill">JavaScript</span>
+                    <span class="badge-pill">ES6+</span>
+                </div>
+            </div>
+
+            <div class="achievement-card fade-in premium-card">
+                <div class="achievement-badge">★</div>
+                <div class="achievement-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+                <h3>React Developer Certified</h3>
+                <p class="achievement-issuer">Issued by: React Training</p>
+                <p class="achievement-date">Completed: February 2025</p>
+                <p class="achievement-desc">Expert knowledge in hooks, state management, and component architecture</p>
+                <div class="achievement-badge-bar">
+                    <span class="badge-pill">React.js</span>
+                    <span class="badge-pill">Hooks</span>
+                </div>
+            </div>
+
+            <div class="achievement-card fade-in premium-card">
+                <div class="achievement-badge">★</div>
+                <div class="achievement-icon">
+                    <i class="fas fa-server"></i>
+                </div>
+                <h3>Full-Stack Bootcamp</h3>
+                <p class="achievement-issuer">Issued by: Web Dev Academy</p>
+                <p class="achievement-date">Completed: March 2025</p>
+                <p class="achievement-desc">12-week intensive bootcamp covering MERN stack and modern web development practices</p>
+                <div class="achievement-badge-bar">
+                    <span class="badge-pill">MERN</span>
+                    <span class="badge-pill">Backend</span>
+                </div>
+            </div>
+
+            <div class="achievement-card fade-in premium-card">
+                <div class="achievement-badge">★</div>
+                <div class="achievement-icon">
+                    <i class="fas fa-trophy"></i>
+                </div>
+                <h3>Top Bootcamp Performer</h3>
+                <p class="achievement-issuer">Issued by: Web Dev Academy</p>
+                <p class="achievement-date">Awarded: March 2025</p>
+                <p class="achievement-desc">Recognized as top 5% performer in bootcamp cohort for excellence and innovation</p>
+                <div class="achievement-badge-bar">
+                    <span class="badge-pill">Excellence</span>
+                    <span class="badge-pill">Innovation</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-subtitle">Let's discuss your next project</p>
+        <div class="contact-container">
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required placeholder="Your name">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required placeholder="Your email">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" required placeholder="Your message..."></textarea>
+                </div>
+                <button type="submit" class="submit-button">Send Message</button>
+            </form>
+
+            <div class="contact-links">
+                <a href="mailto:malakizhar81@gmail.com" class="contact-link">
+                    <i class="fas fa-envelope"></i>
+                    <span>Email</span>
+                </a>
+                <a href="https://github.com/malakizhar" target="_blank" class="contact-link">
+                    <i class="fab fa-github"></i>
+                    <span>GitHub</span>
+                </a>
+                <a href="https://linkedin.com/in/malak-izhar" target="_blank" class="contact-link">
+                    <i class="fab fa-linkedin"></i>
+                    <span>LinkedIn</span>
+                </a>
+                <a href="https://twitter.com/malakizhar" target="_blank" class="contact-link">
+                    <i class="fab fa-twitter"></i>
+                    <span>Twitter</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Izhar - Full-Stack MERN Developer. All rights reserved.</p>
+       
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
